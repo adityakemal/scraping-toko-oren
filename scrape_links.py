@@ -70,7 +70,8 @@ def _resolve_target(args) -> tuple[str, str]:
     """Resolve argparse args → (url, output_name)."""
     # Prioritas 1: positional link
     if args.link:
-        url = args.link.strip()
+        # Bersihkan backslash dari URL (zsh sering tambah \ saat paste URL)
+        url = args.link.strip().replace("\\", "")
         return url, _guess_name(url)
 
     # Prioritas 2: --search

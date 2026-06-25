@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment
+.venv/
+
+# Browser profile (login session)
+.shopee_profile/
+
+# Data hasil scraping
+input/*.csv
+input/*.xlsx
+output/*.csv
+output/*.xlsx
+
+# Environment
+.env
+.env.local
